@@ -1,0 +1,5 @@
+transformer {'algorithm': 'adamuon', 'seed': 314159, 'steps': 250, 'phase': 'tune', 'lr': 0.006, 'candidate': True}
+step=100 train=3.19236 tune=3.22396 peak_bytes=114896384
+step=200 train=2.67206 tune=2.65268 peak_bytes=114896384
+step=250 train=2.62735 tune=2.60185 peak_bytes=114896384
+complete

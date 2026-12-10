@@ -1,0 +1,22 @@
+transformer {'algorithm': 'namo', 'seed': 43, 'steps': 2000, 'phase': 'final', 'lr': 0.006}
+step=100 train=2.54041 validation=2.56356 peak_bytes=107834880
+step=200 train=2.44422 validation=2.48950 peak_bytes=107834880
+step=300 train=2.38840 validation=2.46358 peak_bytes=107834880
+step=400 train=2.39765 validation=2.41544 peak_bytes=107834880
+step=500 train=2.32392 validation=2.38591 peak_bytes=107834880
+step=600 train=2.29821 validation=2.35872 peak_bytes=107834880
+step=700 train=2.27454 validation=2.33415 peak_bytes=107834880
+step=800 train=2.18275 validation=2.30572 peak_bytes=107834880
+step=900 train=2.16989 validation=2.28174 peak_bytes=107834880
+step=1000 train=2.24591 validation=2.24388 peak_bytes=107834880
+step=1100 train=2.05174 validation=2.21960 peak_bytes=107834880
+step=1200 train=2.16336 validation=2.20823 peak_bytes=107834880
+step=1300 train=2.11149 validation=2.18874 peak_bytes=107834880
+step=1400 train=2.10479 validation=2.17975 peak_bytes=107834880
+step=1500 train=1.99610 validation=2.15702 peak_bytes=107834880
+step=1600 train=2.06065 validation=2.13455 peak_bytes=107834880
+step=1700 train=1.97710 validation=2.12843 peak_bytes=107834880
+step=1800 train=1.91688 validation=2.11925 peak_bytes=107834880
+step=1900 train=2.04246 validation=2.10828 peak_bytes=107834880
+step=2000 train=1.98502 validation=2.10254 peak_bytes=107834880
+complete

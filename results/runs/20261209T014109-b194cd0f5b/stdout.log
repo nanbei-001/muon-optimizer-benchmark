@@ -1,0 +1,5 @@
+transformer {'algorithm': 'namo', 'seed': 314159, 'steps': 250, 'phase': 'tune', 'lr': 0.006, 'candidate': True}
+step=100 train=2.50413 tune=2.51977 peak_bytes=107834880
+step=200 train=2.48629 tune=2.46982 peak_bytes=107834880
+step=250 train=2.46647 tune=2.45985 peak_bytes=107834880
+complete

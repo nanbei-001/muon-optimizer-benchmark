@@ -1,0 +1,5 @@
+transformer {'algorithm': 'adamw', 'seed': 314159, 'steps': 250, 'phase': 'tune', 'lr': 0.001, 'candidate': True}
+step=100 train=2.51989 tune=2.50968 peak_bytes=114896384
+step=200 train=2.42579 tune=2.41636 peak_bytes=114896384
+step=250 train=2.38580 tune=2.38647 peak_bytes=114896384
+complete

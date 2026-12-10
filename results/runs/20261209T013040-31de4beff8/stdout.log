@@ -1,0 +1,5 @@
+transformer {'algorithm': 'muon', 'seed': 314159, 'steps': 250, 'phase': 'tune', 'lr': 0.006, 'candidate': True}
+step=100 train=2.46653 tune=2.45256 peak_bytes=107818496
+step=200 train=2.33194 tune=2.32440 peak_bytes=107818496
+step=250 train=2.27691 tune=2.28588 peak_bytes=107818496
+complete

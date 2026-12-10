@@ -1,0 +1,22 @@
+transformer {'algorithm': 'muon2', 'seed': 44, 'steps': 2000, 'phase': 'final', 'lr': 0.006}
+step=100 train=2.51678 validation=2.50994 peak_bytes=114896384
+step=200 train=2.37212 validation=2.35560 peak_bytes=114896384
+step=300 train=2.15805 validation=2.11768 peak_bytes=114896384
+step=400 train=1.86285 validation=1.97359 peak_bytes=114896384
+step=500 train=1.80735 validation=1.89169 peak_bytes=114896384
+step=600 train=1.69902 validation=1.81274 peak_bytes=114896384
+step=700 train=1.54505 validation=1.77233 peak_bytes=114896384
+step=800 train=1.58790 validation=1.73170 peak_bytes=114896384
+step=900 train=1.43291 validation=1.70554 peak_bytes=114896384
+step=1000 train=1.38476 validation=1.67183 peak_bytes=114896384
+step=1100 train=1.43154 validation=1.64414 peak_bytes=114896384
+step=1200 train=1.35773 validation=1.61093 peak_bytes=114896384
+step=1300 train=1.37614 validation=1.60885 peak_bytes=114896384
+step=1400 train=1.32533 validation=1.58248 peak_bytes=114896384
+step=1500 train=1.35449 validation=1.57290 peak_bytes=114896384
+step=1600 train=1.30629 validation=1.55786 peak_bytes=114896384
+step=1700 train=1.27513 validation=1.55320 peak_bytes=114896384
+step=1800 train=1.25384 validation=1.54116 peak_bytes=114896384
+step=1900 train=1.33504 validation=1.54080 peak_bytes=114896384
+step=2000 train=1.29644 validation=1.53525 peak_bytes=114896384
+complete

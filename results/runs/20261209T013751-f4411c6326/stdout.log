@@ -1,0 +1,22 @@
+transformer {'algorithm': 'adamuon', 'seed': 42, 'steps': 2000, 'phase': 'final', 'lr': 0.002}
+step=100 train=2.83980 validation=2.88893 peak_bytes=114896384
+step=200 train=2.48456 validation=2.49586 peak_bytes=114896384
+step=300 train=2.39024 validation=2.41945 peak_bytes=114896384
+step=400 train=2.18870 validation=2.30844 peak_bytes=114896384
+step=500 train=2.01968 validation=2.13626 peak_bytes=114896384
+step=600 train=1.89311 validation=2.04987 peak_bytes=114896384
+step=700 train=1.82481 validation=1.98285 peak_bytes=114896384
+step=800 train=1.59882 validation=1.90769 peak_bytes=114896384
+step=900 train=1.57090 validation=1.85698 peak_bytes=114896384
+step=1000 train=1.60498 validation=1.83153 peak_bytes=114896384
+step=1100 train=1.55274 validation=1.79911 peak_bytes=114896384
+step=1200 train=1.54047 validation=1.76312 peak_bytes=114896384
+step=1300 train=1.50166 validation=1.74637 peak_bytes=114896384
+step=1400 train=1.43021 validation=1.72531 peak_bytes=114896384
+step=1500 train=1.36148 validation=1.70404 peak_bytes=114896384
+step=1600 train=1.43938 validation=1.68911 peak_bytes=114896384
+step=1700 train=1.35170 validation=1.67736 peak_bytes=114896384
+step=1800 train=1.35314 validation=1.66659 peak_bytes=114896384
+step=1900 train=1.29914 validation=1.65695 peak_bytes=114896384
+step=2000 train=1.38949 validation=1.65336 peak_bytes=114896384
+complete

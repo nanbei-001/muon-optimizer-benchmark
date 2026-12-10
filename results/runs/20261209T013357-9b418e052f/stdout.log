@@ -1,0 +1,5 @@
+transformer {'algorithm': 'normuon', 'seed': 314159, 'steps': 250, 'phase': 'tune', 'lr': 0.002, 'candidate': True}
+step=100 train=2.47111 tune=2.46392 peak_bytes=107849216
+step=200 train=2.30423 tune=2.30205 peak_bytes=107849216
+step=250 train=2.23875 tune=2.26008 peak_bytes=107849216
+complete
