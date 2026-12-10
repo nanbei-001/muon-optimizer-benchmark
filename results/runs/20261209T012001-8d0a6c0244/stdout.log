@@ -1,0 +1,2 @@
+stochastic {'objective': 'ill_conditioned_100', 'algorithm': 'muon2', 'noise': 0.1, 'seed': 43, 'lr': 0.03, 'phase': 'final'}
+complete
