@@ -1,0 +1,2 @@
+deterministic {'objective': 'nonconvex', 'algorithm': 'muon2', 'noise': 0.0, 'seed': 314159, 'phase': 'tune'}
+complete

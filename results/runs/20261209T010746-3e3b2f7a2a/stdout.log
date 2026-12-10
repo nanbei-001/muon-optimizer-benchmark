@@ -1,0 +1,2 @@
+deterministic {'objective': 'nonconvex', 'algorithm': 'namo', 'seed': 42, 'lr': 0.3, 'phase': 'final'}
+complete

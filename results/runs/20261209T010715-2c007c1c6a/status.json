@@ -1,0 +1,142 @@
+{
+  "run_id": "20261209T010715-2c007c1c6a",
+  "key": "c96ccb32cdfc08020fe2c4d9fabd54f271337956dda3616fca89c22fd2b5c657",
+  "started": "2026-12-09T01:07:15.716154+00:00",
+  "status": "complete",
+  "experiment": "deterministic",
+  "spec": {
+    "objective": "nonconvex",
+    "algorithm": "muon-svd",
+    "seed": 44,
+    "lr": 0.1,
+    "phase": "final"
+  },
+  "profile": "standard",
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "noise_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "cpu_threads": 2,
+    "mode": "paper",
+    "geometry": {
+      "shapes": [
+        [
+          64,
+          64
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          512,
+          128
+        ]
+      ],
+      "conditions": [
+        10,
+        100,
+        1000
+      ],
+      "sequence_steps": 20,
+      "ns_steps": [
+        1,
+        3,
+        5,
+        10,
+        20,
+        35
+      ]
+    },
+    "math": {
+      "size": 32,
+      "steps": 1000,
+      "tune_steps": 250,
+      "lrs": [
+        0.001,
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.3
+      ],
+      "target_gap": 0.01,
+      "horizons": [
+        100,
+        200,
+        500,
+        1000,
+        2000
+      ],
+      "noise": [
+        0,
+        0.01,
+        0.1,
+        0.5,
+        1
+      ],
+      "noise_objectives": [
+        "quadratic",
+        "ill_conditioned_100",
+        "nonconvex"
+      ]
+    },
+    "ablation": {
+      "extended": false,
+      "repeats": 30
+    },
+    "gpt": {
+      "n_layer": 4,
+      "n_head": 4,
+      "n_embd": 192,
+      "block_size": 128,
+      "batch_size": 16,
+      "accumulation": 1,
+      "max_steps": 2000,
+      "eval_interval": 100,
+      "eval_batches": 12,
+      "warmup": 100,
+      "tune_steps": 250,
+      "lrs": [
+        0.0006,
+        0.002,
+        0.006
+      ],
+      "adamw_lr": 0.001,
+      "weight_decay": 0.1,
+      "precision": "auto",
+      "checkpoint_interval": 100
+    }
+  },
+  "device": "cuda",
+  "source_hash": "c33d530400ce96651a200e9543e6137aada87cbe76bf6ee2a5f1db68154ad35e",
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "PyYAML": "6.0.4",
+      "pytest": "9.2.0"
+    },
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_bytes": 8585216000,
+    "bf16": true,
+    "git_commit": null
+  },
+  "ended": "2026-12-09T01:07:17.266325+00:00"
+}

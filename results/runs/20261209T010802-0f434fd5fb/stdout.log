@@ -1,0 +1,3 @@
+deterministic {'objective': 'matrix_factorization', 'algorithm': 'sgd', 'noise': 0.0, 'seed': 314159, 'phase': 'tune'}
+lr=0.3: Non-finite objective or gradient at step 8
+complete

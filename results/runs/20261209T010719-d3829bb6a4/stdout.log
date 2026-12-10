@@ -1,0 +1,2 @@
+deterministic {'objective': 'nonconvex', 'algorithm': 'muon-ns', 'seed': 42, 'lr': 0.1, 'phase': 'final'}
+complete

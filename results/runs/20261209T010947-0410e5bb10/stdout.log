@@ -1,0 +1,2 @@
+deterministic {'objective': 'quadratic', 'algorithm': 'muon-svd', 'seed': 42, 'lr': 0.007905694150420948, 'phase': 'bound', 'horizon': 1000}
+complete

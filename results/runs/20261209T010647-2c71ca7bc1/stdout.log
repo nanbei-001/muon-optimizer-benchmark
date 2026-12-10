@@ -1,0 +1,2 @@
+deterministic {'objective': 'ill_conditioned_100', 'algorithm': 'namo', 'seed': 43, 'lr': 0.3, 'phase': 'final'}
+complete
