@@ -1,0 +1,2 @@
+stochastic {'objective': 'quadratic', 'algorithm': 'adamuon', 'noise': 0.5, 'seed': 46, 'lr': 0.03, 'phase': 'final'}
+complete

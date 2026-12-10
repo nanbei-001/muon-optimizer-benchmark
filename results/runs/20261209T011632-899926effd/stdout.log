@@ -1,0 +1,2 @@
+stochastic {'objective': 'ill_conditioned_100', 'algorithm': 'adamw', 'noise': 0, 'seed': 45, 'lr': 0.03, 'phase': 'final'}
+complete
