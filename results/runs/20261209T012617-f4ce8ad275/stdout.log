@@ -1,0 +1,2 @@
+stochastic {'objective': 'nonconvex', 'algorithm': 'namo', 'noise': 0.1, 'seed': 46, 'lr': 0.3, 'phase': 'final'}
+complete
