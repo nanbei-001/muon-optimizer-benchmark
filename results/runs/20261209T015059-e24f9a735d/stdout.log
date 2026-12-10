@@ -1,0 +1,2 @@
+ablation {'factor': 'momentum', 'variant': '0.0', 'seed': 44, 'algorithm': 'ablation variant'}
+complete
