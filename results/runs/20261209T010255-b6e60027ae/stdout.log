@@ -1,0 +1,2 @@
+deterministic {'objective': 'quadratic', 'algorithm': 'adamw', 'seed': 44, 'lr': 0.01, 'phase': 'final'}
+complete

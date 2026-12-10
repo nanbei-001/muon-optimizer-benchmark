@@ -1,0 +1,2 @@
+deterministic {'objective': 'ill_conditioned_1', 'algorithm': 'muon2', 'seed': 44, 'lr': 0.03, 'phase': 'final'}
+complete

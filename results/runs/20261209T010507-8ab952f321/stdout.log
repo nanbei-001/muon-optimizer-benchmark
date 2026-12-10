@@ -1,0 +1,2 @@
+deterministic {'objective': 'ill_conditioned_10', 'algorithm': 'muon-ns', 'noise': 0.0, 'seed': 314159, 'phase': 'tune'}
+complete

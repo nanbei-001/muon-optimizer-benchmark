@@ -1,0 +1,2 @@
+deterministic {'objective': 'ill_conditioned_10', 'algorithm': 'adamw', 'seed': 42, 'lr': 0.01, 'phase': 'final'}
+complete
