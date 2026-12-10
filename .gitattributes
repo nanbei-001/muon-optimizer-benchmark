@@ -1,0 +1,5 @@
+﻿# Preserve the bytes used by run hashes and dataset checksums.
+*.py -text
+/configs/*.yaml -text
+/data/** -text
+/results/** -text

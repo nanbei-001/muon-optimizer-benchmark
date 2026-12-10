@@ -1,0 +1,31 @@
+﻿.venv/
+.bootstrap/
+.python/
+.cache/
+.cache-deps/
+.test-deps*/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.source-check/
+
+# Training and analysis output
+/data/*
+!/data/tinyshakespeare.txt
+!/data/shakespeare.json
+/checkpoints/
+/results/*
+!/results/standard-cuda-paper/
+!/results/extended-cuda-paper/
+!/results/runs/
+/results/runs/*/checkpoints/
+/figures/*
+!/figures/standard/
+!/figures/extended/
+/docs/experiment_report.md
+
+# Local LaTeX output and manuscripts
+/paper/
+*.tex

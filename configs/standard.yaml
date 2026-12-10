@@ -1,0 +1,38 @@
+seeds: [42,43,44]
+noise_seeds: [42,43,44,45,46]
+cpu_threads: 2
+mode: "paper"
+geometry:
+  shapes: [[64,64],[256,256],[512,128]]
+  conditions: [10,100,1000]
+  sequence_steps: 20
+  ns_steps: [1,3,5,10,20,35]
+math:
+  size: 32
+  steps: 1000
+  tune_steps: 250
+  lrs: [0.001,0.003,0.01,0.03,0.1,0.3]
+  target_gap: 0.01
+  horizons: [100,200,500,1000,2000]
+  noise: [0,0.01,0.1,0.5,1]
+  noise_objectives: ["quadratic","ill_conditioned_100","nonconvex"]
+ablation:
+  extended: false
+  repeats: 30
+gpt:
+  n_layer: 4
+  n_head: 4
+  n_embd: 192
+  block_size: 128
+  batch_size: 16
+  accumulation: 1
+  max_steps: 2000
+  eval_interval: 100
+  eval_batches: 12
+  warmup: 100
+  tune_steps: 250
+  lrs: [0.0006,0.002,0.006]
+  adamw_lr: 0.001
+  weight_decay: 0.1
+  precision: "auto"
+  checkpoint_interval: 100
