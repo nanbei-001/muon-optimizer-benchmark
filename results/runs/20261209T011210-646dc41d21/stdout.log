@@ -1,0 +1,2 @@
+stochastic {'objective': 'quadratic', 'algorithm': 'muon2', 'noise': 0.01, 'seed': 314159, 'phase': 'tune'}
+complete
